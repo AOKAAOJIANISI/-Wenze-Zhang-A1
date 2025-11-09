@@ -12,10 +12,10 @@ public class GeneralPractitioner extends HealthProfessional {
     }
     
     public void printProfessionalDetails() {
-        System.out.println("医疗专业人员详细信息是：");
-        System.out.println("类型: 全科医生");
+        System.out.println("Details of medical professionals are：");
+        System.out.println("Type: General Practitioner");
         super.printDetails();
-        System.out.println("可以开处方: " + (canPrescribeMedication ? "是" : "否"));
+        System.out.println("Can prescribe: " + (canPrescribeMedication ? "yes" : "no"));
         System.out.println("------------------------");
     }
     

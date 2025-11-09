@@ -19,13 +19,13 @@ public class Appointment {
     }
     
     public void printAppointmentDetails() {
-        System.out.println("预约详情:");
-        System.out.println("患者姓名: " + patientName);
-        System.out.println("患者手机: " + patientPhone);
-        System.out.println("预约时间: " + preferredTime);
-        System.out.println("医生: " + doctor.getName());
-        System.out.println("医生ID: " + doctor.getID());
-        System.out.println("医生专业: " + doctor.getSpecialization());
+        System.out.println("Appointment Details:");
+        System.out.println("Patient Name: " + patientName);
+        System.out.println("Patient's mobile phone: " + patientPhone);
+        System.out.println("Appointment time: " + preferredTime);
+        System.out.println("Doctor: " + doctor.getName());
+        System.out.println("Doctor ID: " + doctor.getID());
+        System.out.println("Doctor's expertise: " + doctor.getSpecialization());
         System.out.println("------------------------");
     }
     

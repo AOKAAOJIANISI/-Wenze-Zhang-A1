@@ -12,10 +12,10 @@ public class Specialist extends HealthProfessional {
     }
     
     public void printProfessionalDetails() {
-        System.out.println("医疗专业人员详细信息是：");
-        System.out.println("类型: 专科医生");
+        System.out.println("Details of medical professionals are：");
+        System.out.println("Type: Specialist");
         super.printDetails();
-        System.out.println("专科领域: " + specialtyArea);
+        System.out.println("Specialist field: " + specialtyArea);
         System.out.println("------------------------");
     }
     
